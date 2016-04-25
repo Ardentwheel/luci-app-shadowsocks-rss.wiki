@@ -1,10 +1,9 @@
-Enable Random Port
+Enable Random Port      (<font color="red">Do not overlap you original Portal.</font>)
 
     Server_Address=your_ip
     Server_port=8888
     Random_Port_start=8900
     Random_Port_last=9000
-    <font color="red" >#Do not overlap you original Portal.</font>
 
     Server:
     iptables -t nat -A PREROUTING -p tcp -m multiport --dport $Random_Port_start:$Random_Port_last -j REDIRECT --to-ports $Server_port
